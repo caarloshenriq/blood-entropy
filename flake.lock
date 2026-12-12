@@ -1,0 +1,61 @@
+{
+  "nodes": {
+    "bccd": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1574297698,
+        "narHash": "sha256-73VUpndIG3z25oofqjIGzoMBHHt4X3EZlnQaUuQb6gE=",
+        "owner": "Shenggan",
+        "repo": "BCCD_Dataset",
+        "rev": "d272fb14cdff6e473fafeeeba32aba5f560e9e43",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Shenggan",
+        "repo": "BCCD_Dataset",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bccd": "bccd",
+        "nixpkgs": "nixpkgs",
+        "sp800-90b": "sp800-90b"
+      }
+    },
+    "sp800-90b": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1779807421,
+        "narHash": "sha256-+wVgWxqKWCYG7uIoBP8mWM4UZadFEbgHe0ew2UvSkw4=",
+        "owner": "usnistgov",
+        "repo": "SP800-90B_EntropyAssessment",
+        "rev": "87c104d0ed4cbc96103e7b8b38d6f2c7e0a6b289",
+        "type": "github"
+      },
+      "original": {
+        "owner": "usnistgov",
+        "repo": "SP800-90B_EntropyAssessment",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
